@@ -1,0 +1,18 @@
+.bby{
+    background-color:aquamarine ;
+}
+.tf{
+    background-color: white;
+}
+.tf{
+    display: flex;
+    justify-content:space-around;
+    padding:10px;
+}
+.junior{
+    text-align: center;
+}
+.pdm{
+    list-style-type: style none;;
+}
+
